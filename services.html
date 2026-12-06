@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Expertise | VN DHOOT &amp; CO - Chartered Accountants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-wordmark">
+        <span class="brand-name">VN DHOOT &amp; CO</span>
+        <span class="brand-subtitle">Chartered Accountants</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary nav-cta">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Services, Approach &amp; Expertise</span>
+        <h1>End-to-end Chartered Accountancy <em>solutions.</em></h1>
+        <p class="hero-lead">
+          From day-to-day tax and GST compliance to statutory audits, corporate structuring, and project finance—explore how VN DHOOT &amp; CO supports your growth.
+        </p>
+        <div class="anchor-pills">
+          <a href="#all-services">Our 7 Core Services</a>
+          <a href="#our-approach">Our Approach</a>
+          <a href="#our-expertise">Expertise &amp; Sectors</a>
+          <a href="#faqs">FAQs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Services Section with Interactive Category Filter -->
+    <section class="section" id="all-services">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="eyebrow">What We Offer</span>
+            <h2>Comprehensive Service Portfolio</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter services by category">
+            <button class="filter-btn active" data-filter="all">All Services</button>
+            <button class="filter-btn" data-filter="tax-gst">Tax &amp; GST</button>
+            <button class="filter-btn" data-filter="audit-accounting">Audit &amp; Accounting</button>
+            <button class="filter-btn" data-filter="corporate-finance">Corporate &amp; Finance</button>
+          </div>
+        </div>
+
+        <div class="services-detail-grid">
+          <!-- 1. Taxation Services -->
+          <article class="service-detail-card" id="taxation" data-category="tax-gst">
+            <div class="service-detail-top">
+              <span class="service-number">01</span>
+              <h3>Taxation Services</h3>
+              <p>Helping businesses and individuals stay compliant while optimizing their tax positions.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>Income Tax Return (ITR) Filing</li>
+              <li>Tax Planning &amp; Advisory</li>
+              <li>TDS Compliance</li>
+              <li>Tax Assessments &amp; Representation</li>
+              <li>International Taxation Support</li>
+            </ul>
+            <a href="contact.html?service=Taxation%20Services" class="text-link">Inquire about Taxation &rarr;</a>
+          </article>
+
+          <!-- 2. GST Consultancy -->
+          <article class="service-detail-card" id="gst" data-category="tax-gst">
+            <div class="service-detail-top">
+              <span class="service-number">02</span>
+              <h3>GST Consultancy</h3>
+              <p>End-to-end Goods &amp; Services Tax solutions for businesses of all sizes.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>GST Registration</li>
+              <li>GST Return Filing</li>
+              <li>GST Audit Support</li>
+              <li>GST Notices &amp; Litigation</li>
+              <li>GST Advisory &amp; Compliance</li>
+            </ul>
+            <a href="contact.html?service=GST%20Consultancy" class="text-link">Inquire about GST &rarr;</a>
+          </article>
+
+          <!-- 3. Audit & Assurance -->
+          <article class="service-detail-card" id="audit" data-category="audit-accounting">
+            <div class="service-detail-top">
+              <span class="service-number">03</span>
+              <h3>Audit &amp; Assurance</h3>
+              <p>Independent and transparent audit services that enhance stakeholder confidence.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>Statutory Audit</li>
+              <li>Tax Audit</li>
+              <li>Internal Audit</li>
+              <li>Concurrent Audit</li>
+              <li>Due Diligence Reviews</li>
+            </ul>
+            <a href="contact.html?service=Audit%20%26%20Assurance" class="text-link">Inquire about Audit &rarr;</a>
+          </article>
+
+          <!-- 4. Accounting & Bookkeeping -->
+          <article class="service-detail-card" id="accounting" data-category="audit-accounting">
+            <div class="service-detail-top">
+              <span class="service-number">04</span>
+              <h3>Accounting &amp; Bookkeeping</h3>
+              <p>Accurate financial records to help you make informed business decisions.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>Bookkeeping Services</li>
+              <li>Financial Statement Preparation</li>
+              <li>MIS Reporting</li>
+              <li>Payroll Accounting</li>
+              <li>Outsourced Accounting Solutions</li>
+            </ul>
+            <a href="contact.html?service=Accounting%20%26%20Bookkeeping" class="text-link">Inquire about Accounting &rarr;</a>
+          </article>
+
+          <!-- 5. Business Registration & Compliance -->
+          <article class="service-detail-card" id="registration" data-category="corporate-finance">
+            <div class="service-detail-top">
+              <span class="service-number">05</span>
+              <h3>Business Registration &amp; Compliance</h3>
+              <p>Assistance in setting up and maintaining legally compliant businesses.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>Company Incorporation</li>
+              <li>LLP Registration</li>
+              <li>Partnership Firm Registration</li>
+              <li>Startup Registration</li>
+              <li>ROC Compliance &amp; Filings</li>
+            </ul>
+            <a href="contact.html?service=Business%20Registration%20%26%20Compliance" class="text-link">Inquire about Registration &rarr;</a>
+          </article>
+
+          <!-- 6. Corporate Advisory Services -->
+          <article class="service-detail-card" id="advisory" data-category="corporate-finance">
+            <div class="service-detail-top">
+              <span class="service-number">06</span>
+              <h3>Corporate Advisory Services</h3>
+              <p>Strategic advice aimed at business growth and financial efficiency.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>Business Structuring</li>
+              <li>Financial Planning</li>
+              <li>Budgeting &amp; Forecasting</li>
+              <li>Risk Assessment</li>
+              <li>Performance Improvement Consulting</li>
+            </ul>
+            <a href="contact.html?service=Corporate%20Advisory%20Services" class="text-link">Inquire about Advisory &rarr;</a>
+          </article>
+
+          <!-- 7. Financial & Loan Consultancy -->
+          <article class="service-detail-card" id="loan-consultancy" data-category="corporate-finance">
+            <div class="service-detail-top">
+              <span class="service-number">07</span>
+              <h3>Financial &amp; Loan Consultancy</h3>
+              <p>Supporting businesses in raising funds and managing finances effectively.</p>
+            </div>
+            <ul class="service-sublist">
+              <li>Project Reports</li>
+              <li>CMA Reports</li>
+              <li>Bank Loan Assistance</li>
+              <li>Working Capital Planning</li>
+              <li>Financial Analysis</li>
+            </ul>
+            <a href="contact.html?service=Financial%20%26%20Loan%20Consultancy" class="text-link">Inquire about Loan Consultancy &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Approach Section -->
+    <section class="section section-dark" id="our-approach">
+      <div class="container">
+        <div class="section-header light">
+          <span class="eyebrow">Methodology</span>
+          <h2>Our Approach</h2>
+          <p class="section-subtext">
+            We combine regulatory precision with practical business insight through a structured four-step engagement model.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-step">
+            <span class="step-badge">Step 01</span>
+            <h3>Understand &amp; Diagnose</h3>
+            <p>We begin by reviewing your business model, historical filings, financial controls, and growth objectives to identify gaps and opportunities.</p>
+          </div>
+          <div class="approach-step">
+            <span class="step-badge">Step 02</span>
+            <h3>Strategize &amp; Structure</h3>
+            <p>We design compliant tax strategies, entity structures, or reporting systems tailored to minimize risk and optimize financial outcomes.</p>
+          </div>
+          <div class="approach-step">
+            <span class="step-badge">Step 03</span>
+            <h3>Execute with Precision</h3>
+            <p>Using technology-driven workflows, we handle filings, audits, reconciliations, and documentation accurately and ahead of statutory deadlines.</p>
+          </div>
+          <div class="approach-step">
+            <span class="step-badge">Step 04</span>
+            <h3>Review &amp; Advise</h3>
+            <p>Beyond compliance, we provide ongoing MIS insights, regulatory updates, and strategic counsel to guide long-term decision-making.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Expertise & Clients Served -->
+    <section class="section section-tinted" id="our-expertise">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Sector Knowledge</span>
+          <h2>Our Expertise &amp; Clients Served</h2>
+        </div>
+
+        <div class="expertise-grid">
+          <div class="expertise-box">
+            <h3>Startups &amp; Emerging Ventures</h3>
+            <p>Entity selection, DPIIT startup registration, financial structuring, budgeting, and early-stage compliance.</p>
+          </div>
+          <div class="expertise-box">
+            <h3>SMEs &amp; Family Businesses</h3>
+            <p>End-to-end bookkeeping, GST reconciliations, working capital planning, CMA reports, and bank loan documentation.</p>
+          </div>
+          <div class="expertise-box">
+            <h3>Corporates &amp; LLPs</h3>
+            <p>Statutory and internal audits, ROC annual filings, corporate tax planning, risk assessments, and MIS dashboards.</p>
+          </div>
+          <div class="expertise-box">
+            <h3>Manufacturing &amp; Trading</h3>
+            <p>Inventory &amp; concurrent audits, ITC optimization under GST, project financing reports, and margin improvement consulting.</p>
+          </div>
+          <div class="expertise-box">
+            <h3>Service Professionals</h3>
+            <p>Presumptive and regular ITR filings, GST compliance, TDS management, and wealth-oriented tax planning.</p>
+          </div>
+          <div class="expertise-box">
+            <h3>Individuals &amp; NRIs</h3>
+            <p>Personal income tax planning, capital gains advisory, international taxation support, and assessment representation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Accordion -->
+    <section class="section" id="faqs">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I choose between a Private Limited Company, LLP, or Partnership?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>The right structure depends on your funding plans, liability protection needs, number of founders, and compliance budget. During our initial consultation, we evaluate your goals and recommend the most tax-efficient and scalable structure.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you handle ongoing monthly GST and TDS compliance for SMEs?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. We offer complete monthly and quarterly retainers covering bookkeeping, GSTR filings, ITC reconciliation, TDS deductions/returns, and advance tax calculations.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What documents are required for preparing a CMA Report or Project Report for a bank loan?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Typically, we require the past 2&ndash;3 years of audited financials and ITRs (for existing businesses), provisional numbers for the current year, proposed expansion/machinery quotations, and projected sales assumptions.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can you assist with Income Tax or GST notices and assessments?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Our Taxation and GST teams handle notice reviews, drafting replies, reconciliation statements, and formal representation before tax authorities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <span class="eyebrow">Let's Discuss Your Needs</span>
+          <h2>Ready to get started with VN DHOOT &amp; CO?</h2>
+          <p>Reach out to schedule a tailored consultation with our partners.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Contact Us Today</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-wordmark footer-brand">
+          <span class="brand-name">VN DHOOT &amp; CO</span>
+          <span class="brand-subtitle">Chartered Accountants</span>
+        </div>
+        <p class="footer-desc">
+          Delivering reliable, ethical, and strategic Chartered Accountancy services across taxation, audit, compliance, and financial advisory since 2015.
+        </p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html#our-approach">Our Approach</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Practice Areas</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#taxation">Taxation Services</a></li>
+          <li><a href="services.html#gst">GST Consultancy</a></li>
+          <li><a href="services.html#audit">Audit &amp; Assurance</a></li>
+          <li><a href="services.html#registration">Business Registration</a></li>
+          <li><a href="services.html#loan-consultancy">Loan Consultancy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Office</h4>
+        <ul class="footer-contact">
+          <li>3rd Floor, THE HUB, Parijat Nagar,<br />Nashik, Maharashtra 422005</li>
+          <li>Phone: <a href="tel:+919922623121">+91 99226 23121</a></li>
+          <li>Email: <a href="mailto:govinda.dhoot@gmail.com">govinda.dhoot@gmail.com</a></li>
+          <li>Hours: Mon &ndash; Sat, 10:00 AM &ndash; 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> VN DHOOT &amp; CO, Chartered Accountants. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

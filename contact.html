@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | VN DHOOT &amp; CO - Chartered Accountants, Nashik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-wordmark">
+        <span class="brand-name">VN DHOOT &amp; CO</span>
+        <span class="brand-subtitle">Chartered Accountants</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary nav-cta">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Get In Touch</span>
+        <h1>Let's discuss your financial &amp; <em>compliance needs.</em></h1>
+        <p class="hero-lead">
+          Reach out to schedule a consultation at our Parijat Nagar, Nashik office or send us an inquiry below.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Office Details & Photo -->
+        <div class="contact-info-column">
+          <div class="contact-details-card">
+            <span class="badge">Office Details</span>
+            <h2>VN DHOOT &amp; CO</h2>
+
+            <div class="contact-item">
+              <strong>Office Address</strong>
+              <p>3rd Floor, THE HUB, Parijat Nagar,<br />Nashik, Maharashtra 422005</p>
+            </div>
+
+            <div class="contact-item">
+              <strong>Phone / WhatsApp</strong>
+              <p><a href="tel:+919922623121">+91 99226 23121</a></p>
+            </div>
+
+            <div class="contact-item">
+              <strong>Email</strong>
+              <p><a href="mailto:govinda.dhoot@gmail.com">govinda.dhoot@gmail.com</a></p>
+            </div>
+
+            <div class="contact-item">
+              <strong>Working Hours</strong>
+              <p>Monday &ndash; Saturday: 10:00 AM &ndash; 6:00 PM<br />Sunday: Closed</p>
+            </div>
+
+            <div class="contact-quick-actions">
+              <a href="https://wa.me/919922623121" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Message on WhatsApp</a>
+            </div>
+          </div>
+
+          <figure class="contact-office-photo">
+            <img src="images/office-reception.jpg" alt="VN DHOOT & CO Reception at THE HUB, Parijat Nagar, Nashik" loading="lazy" />
+            <figcaption>3rd Floor, THE HUB, Parijat Nagar, Nashik</figcaption>
+          </figure>
+        </div>
+
+        <!-- Consultation Inquiry Form -->
+        <div class="contact-form-card">
+          <span class="eyebrow">Send An Inquiry</span>
+          <h2>Request a Consultation</h2>
+          <p class="form-intro">Fill in your details and select the service you need assistance with. Our team will get back to you promptly.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="required">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Required <span class="required">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">-- Select a Practice Area --</option>
+                <option value="Taxation Services">Taxation Services</option>
+                <option value="GST Consultancy">GST Consultancy</option>
+                <option value="Audit & Assurance">Audit &amp; Assurance</option>
+                <option value="Accounting & Bookkeeping">Accounting &amp; Bookkeeping</option>
+                <option value="Business Registration & Compliance">Business Registration &amp; Compliance</option>
+                <option value="Corporate Advisory Services">Corporate Advisory Services</option>
+                <option value="Financial & Loan Consultancy">Financial &amp; Loan Consultancy</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Brief Message <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Briefly describe your requirement (e.g., ITR filing, GST audit, new company setup, CMA report)..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+
+            <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Location</span>
+          <h2>Find Us in Parijat Nagar, Nashik</h2>
+        </div>
+        <div class="map-wrapper">
+          <iframe
+            title="VN DHOOT & CO Office Location Map - THE HUB, Parijat Nagar, Nashik"
+            src="https://www.google.com/maps?q=THE+HUB+Parijat+Nagar+Nashik+Maharashtra+422005&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-wordmark footer-brand">
+          <span class="brand-name">VN DHOOT &amp; CO</span>
+          <span class="brand-subtitle">Chartered Accountants</span>
+        </div>
+        <p class="footer-desc">
+          Delivering reliable, ethical, and strategic Chartered Accountancy services across taxation, audit, compliance, and financial advisory since 2015.
+        </p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html#our-approach">Our Approach</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Practice Areas</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#taxation">Taxation Services</a></li>
+          <li><a href="services.html#gst">GST Consultancy</a></li>
+          <li><a href="services.html#audit">Audit &amp; Assurance</a></li>
+          <li><a href="services.html#registration">Business Registration</a></li>
+          <li><a href="services.html#loan-consultancy">Loan Consultancy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Office</h4>
+        <ul class="footer-contact">
+          <li>3rd Floor, THE HUB, Parijat Nagar,<br />Nashik, Maharashtra 422005</li>
+          <li>Phone: <a href="tel:+919922623121">+91 99226 23121</a></li>
+          <li>Email: <a href="mailto:govinda.dhoot@gmail.com">govinda.dhoot@gmail.com</a></li>
+          <li>Hours: Mon &ndash; Sat, 10:00 AM &ndash; 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> VN DHOOT &amp; CO, Chartered Accountants. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
