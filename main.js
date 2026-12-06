@@ -77,12 +77,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // 6. Contact Form Validation & Confirmation (contact.html)
+  // 6. Contact Form Validation & Live Gmail Submission via FormSubmit (contact.html)
   const contactForm = document.getElementById("contactForm");
   const formFeedback = document.getElementById("formFeedback");
 
   if (contactForm && formFeedback) {
-    contactForm.addEventListener("submit", (event) => {
+    contactForm.addEventListener("submit", async (event) => {
       event.preventDefault();
 
       const fullName = document.getElementById("fullName").value.trim();
@@ -90,6 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const phone = document.getElementById("phone").value.trim();
       const service = document.getElementById("service").value;
       const message = document.getElementById("message").value.trim();
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
 
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       const digitsOnly = phone.replace(/\D/g, "");
@@ -112,9 +113,46 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      formFeedback.className = "form-feedback success";
-      formFeedback.textContent = `Thank you, ${fullName}! Your inquiry regarding "${service}" has been recorded. Our team at VN DHOOT & CO will contact you shortly on ${phone} or ${email}.`;
-      contactForm.reset();
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending Inquiry...";
+      formFeedback.className = "form-feedback";
+      formFeedback.textContent = "";
+
+      try {
+        const response = await fetch("https://formsubmit.co/ajax/govinda.dhoot@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            _subject: `New Website Inquiry (${service}) - VN DHOOT & CO`,
+            _template: "table",
+            Name: fullName,
+            Email: email,
+            Phone: phone,
+            Service_Required: service,
+            Message: message,
+          }),
+        });
+
+        const result = await response.json();
+
+        if (response.ok && (result.success === "true" || result.success === true)) {
+          formFeedback.className = "form-feedback success";
+          formFeedback.textContent = `Thank you, ${fullName}! Your inquiry regarding "${service}" has been sent to VN DHOOT & CO. We will get back to you shortly.`;
+          contactForm.reset();
+        } else {
+          throw new Error("Submission failed");
+        }
+      } catch (error) {
+        formFeedback.className = "form-feedback error";
+        formFeedback.textContent =
+          "Could not send right now. Please call +91 99226 23121 or email govinda.dhoot@gmail.com directly.";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Submit Inquiry";
+      }
     });
   }
 });
